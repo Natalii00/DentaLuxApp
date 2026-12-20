@@ -1,0 +1,52 @@
+﻿<UserControl x:Class="DentaLuxApp.UserControls.ToothChart"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Margin="10">
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Верхняя челюсть" FontWeight="Bold" Margin="0,0,0,5"/>
+                <UniformGrid Columns="8" Margin="0,0,0,10">
+                    <!-- Ряд 1 -->
+                    <Button Content="18" Tag="18" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="17" Tag="17" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="16" Tag="16" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="15" Tag="15" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="14" Tag="14" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="13" Tag="13" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="12" Tag="12" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="11" Tag="11" Click="ToothButton_Click" Margin="2"/>
+                    <!-- Ряд 2 -->
+                    <Button Content="21" Tag="21" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="22" Tag="22" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="23" Tag="23" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="24" Tag="24" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="25" Tag="25" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="26" Tag="26" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="27" Tag="27" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="28" Tag="28" Click="ToothButton_Click" Margin="2"/>
+                </UniformGrid>
+                <TextBlock Text="Нижняя челюсть" FontWeight="Bold" Margin="0,10,0,5"/>
+                <UniformGrid Columns="8" Margin="0,0,0,10">
+                    <!-- Ряд 3 -->
+                    <Button Content="48" Tag="48" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="47" Tag="47" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="46" Tag="46" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="45" Tag="45" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="44" Tag="44" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="43" Tag="43" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="42" Tag="42" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="41" Tag="41" Click="ToothButton_Click" Margin="2"/>
+                    <!-- Ряд 4 -->
+                    <Button Content="31" Tag="31" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="32" Tag="32" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="33" Tag="33" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="34" Tag="34" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="35" Tag="35" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="36" Tag="36" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="37" Tag="37" Click="ToothButton_Click" Margin="2"/>
+                    <Button Content="38" Tag="38" Click="ToothButton_Click" Margin="2"/>
+                </UniformGrid>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>
